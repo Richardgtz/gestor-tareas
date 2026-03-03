@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/gestor-tareas/static/css/main.48bc273a.css",
+    "main.js": "/gestor-tareas/static/js/main.0e1775e8.js",
+    "index.html": "/gestor-tareas/index.html",
+    "main.48bc273a.css.map": "/gestor-tareas/static/css/main.48bc273a.css.map",
+    "main.0e1775e8.js.map": "/gestor-tareas/static/js/main.0e1775e8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.48bc273a.css",
+    "static/js/main.0e1775e8.js"
+  ]
+}
